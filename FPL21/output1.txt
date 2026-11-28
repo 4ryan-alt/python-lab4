@@ -1,0 +1,13 @@
+All students with Total:
+     Name  Maths  Science  Total
+0   Aarav     85       78    163
+1   Priya     92       88    180
+2   Rohan     70       65    135
+3   Sneha     80       75    155
+4  Vikram     60       55    115
+Students with Total greater than 150:
+    Name  Maths  Science  Total
+0  Aarav     85       78    163
+1  Priya     92       88    180
+3  Sneha     80       75    155
+Filtered rows saved to filtered_students.csv

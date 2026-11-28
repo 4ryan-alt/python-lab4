@@ -1,0 +1,12 @@
+All students with Total:
+     Name  Maths  Science  Total
+0   Arjun     85       80    165
+1  Ishita     85       80    165
+2   Naina     70       72    142
+3   Kabir     95       90    185
+Students with Total greater than 150:
+     Name  Maths  Science  Total
+0   Arjun     85       80    165
+1  Ishita     85       80    165
+3   Kabir     95       90    185
+Filtered rows saved to filtered_students.csv
