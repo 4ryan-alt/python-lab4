@@ -1,0 +1,5 @@
+     Item  Price  Quantity
+0   Apple    100         5
+1  Banana    100         8
+2  Orange     80        10
+Barplot saved as seaborn_price_plot.png

@@ -1,0 +1,6 @@
+       Item  Price  Quantity
+0       Pen     20        10
+1  Notebook     50         5
+2       Bag    500         2
+3    Bottle    150         8
+Barplot saved as seaborn_price_plot.png

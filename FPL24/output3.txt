@@ -1,0 +1,5 @@
+    Item  Price  Quantity
+0  Chair   2500         4
+1  Table   5000         0
+2   Lamp   1200         6
+Barplot saved as seaborn_price_plot.png
