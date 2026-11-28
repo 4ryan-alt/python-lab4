@@ -1,0 +1,7 @@
+Enter numbers separated by space: Array: [5. 5. 5. 5.]
+Sum: 20.0
+Average: 5.0
+Maximum: 5.0
+Elements greater than average: []
+Total of elements greater than average: 0.0
+Count of elements greater than average: 0

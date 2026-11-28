@@ -1,0 +1,7 @@
+Enter numbers separated by space: Array: [12.  7. 19.  4. 25.  9.]
+Sum: 76.0
+Average: 12.666666666666666
+Maximum: 25.0
+Elements greater than average: [19. 25.]
+Total of elements greater than average: 44.0
+Count of elements greater than average: 2
