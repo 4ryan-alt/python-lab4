@@ -1,7 +1,7 @@
-Enter numbers separated by space: Array: [12.  7. 19.  4. 25.  9.]
-Sum: 76.0
-Average: 12.666666666666666
-Maximum: 25.0
-Elements greater than average: [19. 25.]
-Total of elements greater than average: 44.0
-Count of elements greater than average: 2
+Enter the number of elements: Enter the elements separated by space: Array: [ 100 -100]
+Maximum: 100
+Minimum: -100
+Mean: 0.0
+Elements at odd indices: [-100]
+Array after adding 5 to every element: [105 -95]
+Mean (two decimal places): 0.00

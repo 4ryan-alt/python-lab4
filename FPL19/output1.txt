@@ -1,7 +1,7 @@
-Enter numbers separated by space: Array: [10. 20. 30. 40. 50.]
-Sum: 150.0
-Average: 30.0
-Maximum: 50.0
-Elements greater than average: [40. 50.]
-Total of elements greater than average: 90.0
-Count of elements greater than average: 2
+Enter the number of elements: Enter the elements separated by space: Array: [10 20 30 40 50]
+Maximum: 50
+Minimum: 10
+Mean: 30.0
+Elements at odd indices: [20 40]
+Array after adding 5 to every element: [15 25 35 45 55]
+Mean (two decimal places): 30.00

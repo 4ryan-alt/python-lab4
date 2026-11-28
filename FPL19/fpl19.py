@@ -1,15 +1,12 @@
 import numpy as np
 
-numbers = list(map(float, input("Enter numbers separated by space: ").split()))
+n = int(input("Enter the number of elements: "))
+numbers = list(map(int, input("Enter the elements separated by space: ").split()))[:n]
 arr = np.array(numbers)
-total = np.sum(arr)
-average = np.mean(arr)
-maximum = np.max(arr)
-above = arr[arr > average]
 print("Array:", arr)
-print("Sum:", total)
-print("Average:", average)
-print("Maximum:", maximum)
-print("Elements greater than average:", above)
-print("Total of elements greater than average:", np.sum(above))
-print("Count of elements greater than average:", len(above))
+print("Maximum:", np.max(arr))
+print("Minimum:", np.min(arr))
+print("Mean:", np.mean(arr))
+print("Elements at odd indices:", arr[1::2])
+print("Array after adding 5 to every element:", arr + 5)
+print("Mean (two decimal places):", format(np.mean(arr), ".2f"))
