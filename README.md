@@ -8,7 +8,7 @@ One folder per question (FPL19 to FPL24). Each folder has the Python program, sa
 
 | Folder | Topic | Question |
 | ------ | ----- | -------- |
-| FPL19 | NumPy | Sum, average, maximum; total and count of elements greater than the average |
+| FPL19 | NumPy | Array Analyzer — max, min, mean; odd-index slicing; add 5 (vectorized); mean to 2 decimals |
 | FPL20 | NumPy | Variance and standard deviation; elements greater than mean + standard deviation |
 | FPL21 | Pandas | Add Total column, filter Total > 150, save filtered rows to a new CSV |
 | FPL22 | Pandas | Fill missing Science marks with the column mean, find the max-total student |
@@ -50,7 +50,7 @@ python fpl24.py
 
 Every program was tested with 3 inputs, including a boundary case or a tie:
 
-- FPL19: normal set, all-equal set (nothing above average), mixed set with a negative-free spread
+- FPL19: normal set, negatives-and-zero set, boundary n = 2 set
 - FPL20: normal set, all-equal set (zero variance), classic set with one element above mean + std dev
 - FPL21: normal CSV, boundary CSV with a Total of exactly 150 (excluded, filter is > 150), tie CSV with two equal Totals
 - FPL22: one missing Science mark, tie for maximum total, several missing Science marks
