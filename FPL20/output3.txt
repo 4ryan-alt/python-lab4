@@ -1,0 +1,6 @@
+Enter numbers separated by space: Array: [2. 4. 4. 4. 5. 5. 7. 9.]
+Mean: 5.0
+Variance: 4.0
+Standard Deviation: 2.0
+Mean + Standard Deviation: 7.0
+Elements greater than mean + standard deviation: [9.0]

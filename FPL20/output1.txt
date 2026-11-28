@@ -1,0 +1,6 @@
+Enter numbers separated by space: Array: [10. 20. 30. 40. 50.]
+Mean: 30.0
+Variance: 200.0
+Standard Deviation: 14.142135623730951
+Mean + Standard Deviation: 44.14213562373095
+Elements greater than mean + standard deviation: [50.0]
