@@ -1,0 +1,12 @@
+Mean of Science marks: 68.25
+Students after filling missing Science marks:
+     Name  Maths  Science   Total
+0   Aarav     85    78.00  163.00
+1   Priya     92    68.25  160.25
+2   Rohan     70    65.00  135.00
+3   Sneha     80    75.00  155.00
+4  Vikram     60    55.00  115.00
+Student(s) with maximum total marks:
+    Name  Maths  Science  Total
+0  Aarav     85     78.0  163.0
+Cleaned data saved to cleaned_students.csv
