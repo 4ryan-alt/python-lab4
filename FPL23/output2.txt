@@ -1,0 +1,2 @@
+Items and prices: {'Apple': 100, 'Banana': 100, 'Orange': 80, 'Mango': 150}
+Bar chart saved as price_of_items.png

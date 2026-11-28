@@ -1,0 +1,2 @@
+Items and prices: {'Pen': 20, 'Notebook': 50, 'Bag': 500, 'Bottle': 150, 'Pencil': 10}
+Bar chart saved as price_of_items.png

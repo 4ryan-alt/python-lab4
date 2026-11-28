@@ -1,0 +1,2 @@
+Items and prices: {'Laptop': 45000}
+Bar chart saved as price_of_items.png
